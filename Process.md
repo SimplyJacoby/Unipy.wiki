@@ -1,5 +1,5 @@
 ## Installing Python for Unity
 [Python for Unity](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/index.html) is an experimental package that allows a user to run python scripts in Unity. Since it is experimental, there is an unconventional way of installing it:
-In Window > Package Manager > 
-![](https://github.com/SimplyJacoby/Unipy/blob/main/Images/AddPackageByName.png)
+In Window > Package Manager ><br>
+![](https://github.com/SimplyJacoby/Unipy/blob/main/Images/AddPackageByName.png)<br>
 Enter `com.unity.scripting.python`. No need to enter a version, it should install the most recent.
