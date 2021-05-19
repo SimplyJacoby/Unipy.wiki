@@ -1,0 +1,1 @@
+I need to find a way to run python scripts in a Unity project. I should be able to send and receive data of multiple parameters such as arrays, strings, and integers.
