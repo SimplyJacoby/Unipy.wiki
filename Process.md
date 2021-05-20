@@ -38,7 +38,7 @@ In this repository I have created a simple Unity project that can run a Python s
     * `UnityEngine.GameObject.Find("name_of_ui_text_object").GetComponent("UnityEngine.UI.Text").text`
   * To set the text you would write this:
     * `UnityEngine.GameObject.Find("name_of_ui_text_object").GetComponent("UnityEngine.UI.Text").text = "new text"`
-* You can access variables from the calling C# script as long as they are global and public.
+* You can access variables from the calling C# script as long as they are global and public. You also have to be sure to link the C# to a Unity GameObject so that the script is accessible as a component.
   * To get the value of a variable you would write:
     * `UnityEngine.GameObject.Find("name_of_object_that_holds_script").GetComponent("name_of_c#_class").variable_name`
   * To set the value of a variable you would write:
