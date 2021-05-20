@@ -12,10 +12,18 @@ This method is a little less desirable because you are sourcing Python for Unity
 
 ## Getting Started
 [Python for Unity Settings Documentation](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/settings.html)<br>
-[Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)
 ### Points of Note
 * Version 4.0.0exp5 uses Python 3.7.9
 * You can add any Python library you need to this Python installation
   * Go to Edit > Project Settings > Python for Unity > Spawn Shell in environment
   * Use pip to install any library you need
 * Compatible with requirements.txt file to ensure everyone is using the same libraries and versions
+
+## Guide
+[Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)
+In this repository I have created a simple Unity project that can run a Python script. You can look through that to get a feel for what you can do.
+### Points of Note
+* There is not a way to simply pass Unity or C# data directly to a Python function. Data must be gathered by Python so I recommend creating an intermediary Python script to act as a messenger between the Python function you wish to interact with and the Unity/C# code.
+* You can access UnityEngine in Python, simply `import UnityEngine` and use it how you would in C#
+  * For example if you wanted to get the text of a UI Text object, you would write something like this:
+    * UnityEngine.GameObject.Find("name_of_ui_text_object").GetComponent("UnityEngine.UI.Text").text
