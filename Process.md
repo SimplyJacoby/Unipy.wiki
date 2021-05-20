@@ -22,6 +22,11 @@ This method is a little less desirable because you are sourcing Python for Unity
 ## Guide
 [Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)
 In this repository I have created a simple Unity project that can run a Python script. You can look through that to get a feel for what you can do.
+### Calling the Python Script in a C# Script
+* Include these imports `using UnityEditor.Scripting.Python;<br>
+using UnityEditor;<br>
+using UnityEngine;`
+
 ### Points of Note
 * There is not a way to simply pass Unity or C# data directly to a Python function. Data must be gathered by Python so I recommend creating an intermediary Python script to act as a messenger between the Python function you wish to interact with and the Unity/C# code.
 * You can access UnityEngine in Python, simply `import UnityEngine` and use it how you would in C#
@@ -29,3 +34,4 @@ In this repository I have created a simple Unity project that can run a Python s
     * `UnityEngine.GameObject.Find("name_of_ui_text_object").GetComponent("UnityEngine.UI.Text").text`
 * You can access variables from the calling C# script as long as they are global and public.
   * `UnityEngine.GameObject.Find("name_of_object_that_holds_script").GetComponent("name_of_c#_class").variable_name`
+  * This seems to work with any kind of primitive type and their wrappers, as well as arrays.
