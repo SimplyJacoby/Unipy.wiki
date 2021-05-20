@@ -18,3 +18,4 @@ This method is a little less desirable because you are sourcing Python for Unity
 * You can add any Python library you need to this Python installation
   * Go to Edit > Project Settings > Python for Unity > Spawn Shell in environment
   * Use pip to install any library you need
+* Compatible with requirements.txt file to ensure everyone is using the same libraries and versions
