@@ -23,9 +23,10 @@ This method is a little less desirable because you are sourcing Python for Unity
 [Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)
 In this repository I have created a simple Unity project that can run a Python script. You can look through that to get a feel for what you can do.
 ### Calling the Python Script in a C# Script
-* Include these imports `using UnityEditor.Scripting.Python;<br>
-using UnityEditor;<br>
-using UnityEngine;`
+* Include these imports `using UnityEditor.Scripting.Python;`<br>
+`using UnityEditor;`<br>
+`using UnityEngine;`
+*
 
 ### Points of Note
 * There is not a way to simply pass Unity or C# data directly to a Python function. Data must be gathered by Python so I recommend creating an intermediary Python script to act as a messenger between the Python function you wish to interact with and the Unity/C# code.
