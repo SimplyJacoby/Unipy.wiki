@@ -29,7 +29,7 @@ In this repository I have created a simple Unity project that can run a Python s
 `using UnityEngine;`
 * To run a Python file:
   * `PythonRunner.RunFile($"{Application.dataPath}/name_of_python_file.py");`
-* You don't have to use `Application.dataPath`, the Python file can be stored anywhere.
+  * You don't have to use `Application.dataPath`, the Python file can be stored anywhere.
 ### Using a Python script to collect and send data
 * You can access UnityEngine in Python, simply `import UnityEngine` and use it how you would in C#
   * For example if you wanted to get the text of a UI Text object, you would write something like this:
