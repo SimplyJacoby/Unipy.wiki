@@ -20,7 +20,7 @@ This method is a little less desirable because you are sourcing Python for Unity
 * Compatible with requirements.txt file to ensure everyone is using the same libraries and versions
 
 ## Guide
-[Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)
+[Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)<br>
 In this repository I have created a simple Unity project that can run a Python script. You can look through that to get a feel for what you can do.
 ### Calling the Python Script in a C# Script
 * Include these imports<br>
