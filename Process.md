@@ -9,3 +9,7 @@ In Window > Package Manager ><br>
 ![](https://github.com/SimplyJacoby/Unipy/blob/main/Images/AddPackageByGitURL.png)<br>
 Enter `https://github.com/needle-mirror/com.unity.scripting.python.git`.<br>
 This method is a little less desirable because you are sourcing Python for Unity from a third party git repository. I would assume updates to this repo will not be immediate.
+
+## Getting Started
+[Python for Unity Settings Documentation](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/settings.html)<br>
+[Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)
