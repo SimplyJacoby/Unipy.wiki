@@ -21,7 +21,9 @@ This method is a little less desirable because you are sourcing Python for Unity
 
 ## Guide
 [Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)<br>
-In this repository I have created a simple Unity project that can run a Python script. You can look through that to get a feel for what you can do.
+In this repository I have created a simple Unity project that can run a Python script. You can look through that to get a feel for what you can do.<br>
+- [script.py](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy/Assets/script.py)
+- [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy/Assets/CallingPython.cs)
 ### Calling the Python Script in a C# Script
 * Include these imports<br>
 `using UnityEditor.Scripting.Python;`<br>
