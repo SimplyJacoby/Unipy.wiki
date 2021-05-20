@@ -13,3 +13,8 @@ This method is a little less desirable because you are sourcing Python for Unity
 ## Getting Started
 [Python for Unity Settings Documentation](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/settings.html)<br>
 [Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)
+### Points of Note
+* Version 4.0.0exp5 uses Python 3.7.9
+* You can add any Python library you need to this Python installation
+  * Go to Edit > Project Settings > Python for Unity > Spawn Shell in environment
+  * Use pip to install any library you need
