@@ -4,7 +4,7 @@
 In Window > Package Manager ><br>
 ![](https://github.com/SimplyJacoby/Unipy/blob/main/Images/AddPackageByName.png)<br>
 Enter `com.unity.scripting.python`. No need to enter a version, it should install the most recent.<br>
-### For older Unity versions:
+### For older Unity versions
 In Window > Package Manager ><br>
 ![](https://github.com/SimplyJacoby/Unipy/blob/main/Images/AddPackageByGitURL.png)<br>
 Enter `https://github.com/needle-mirror/com.unity.scripting.python.git`.
