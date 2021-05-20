@@ -26,4 +26,4 @@ In this repository I have created a simple Unity project that can run a Python s
 * There is not a way to simply pass Unity or C# data directly to a Python function. Data must be gathered by Python so I recommend creating an intermediary Python script to act as a messenger between the Python function you wish to interact with and the Unity/C# code.
 * You can access UnityEngine in Python, simply `import UnityEngine` and use it how you would in C#
   * For example if you wanted to get the text of a UI Text object, you would write something like this:
-    * UnityEngine.GameObject.Find("name_of_ui_text_object").GetComponent("UnityEngine.UI.Text").text
+    * `UnityEngine.GameObject.Find("name_of_ui_text_object").GetComponent("UnityEngine.UI.Text").text`
