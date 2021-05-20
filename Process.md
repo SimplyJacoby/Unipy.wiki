@@ -7,4 +7,5 @@ Enter `com.unity.scripting.python`. No need to enter a version, it should instal
 ### For older Unity versions
 In Window > Package Manager ><br>
 ![](https://github.com/SimplyJacoby/Unipy/blob/main/Images/AddPackageByGitURL.png)<br>
-Enter `https://github.com/needle-mirror/com.unity.scripting.python.git`.
+Enter `https://github.com/needle-mirror/com.unity.scripting.python.git`.<br>
+This method is a little less desirable because you are sourcing Python for Unity from a third party git repository. I would assume updates to this repo will not be immediate.
