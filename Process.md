@@ -43,6 +43,10 @@ In this repository I have created a simple Unity project that can run a Python s
     * `UnityEngine.GameObject.Find("name_of_object_that_holds_script").GetComponent("name_of_c#_class").variable_name`
   * To set the value of a variable you would write:
     * `UnityEngine.GameObject.Find("name_of_object_that_holds_script").GetComponent("name_of_c#_class").variable_name = 6`
-  * This seems to work with any kind of primitive type and their wrappers, as well as arrays.
+  * This seems to work with any kind of primitive type and their wrappers, as well as arrays to some extent (see below).
 ### Points of Note
+* You can call multiple Python scripts from a C# script.
 * There is not a way to simply pass Unity or C# data directly to a Python function. Data must be gathered by Python so I recommend creating an intermediary Python script to act as a messenger between the Python function you wish to interact with and the Unity/C# code.
+* Since Python doesn't explicitly support arrays in the same way as C# (Python has Lists), using arrays from C# isn't as straightforward as other variable types. Luckily, Python seems to be okay with indexing C# arrays, so you can access individual values. This means that we can iterate through a C# array to create a new identical Python List. The only issue is that there is no easy way to get the length of the C# array in Python, so what I did was create a global int variable in C# to store the length of the array, which I can then access in Python.
+  * Setting values in a C# from Python is easy since we can index the array.
+  * Adding values to a List in Python is easy, but eventually the List must be made back in to an array when it is sent to C#. After some testing, I think it would be way easier to send the Python List back to a C# ArrayList since an ArrayList is dynamically sizeable. Then you would just convert the ArrayList to an array within C#.
