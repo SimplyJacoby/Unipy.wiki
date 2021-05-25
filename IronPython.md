@@ -24,4 +24,4 @@
 - Use the engine to run a Python script
   - dynamic py = engine.ExecuteFile("path/to/file.py");
 - Use py to access variables, methods, classes, etc in the Python script using dot notation
-  - See script.py and CallingPython.cs for examples of how to do this.
+  - See [script.py](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy4/Assets/Python/script.py)and [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy4/Assets/Scripts/CallingPython.cs) for examples of how to do this.
