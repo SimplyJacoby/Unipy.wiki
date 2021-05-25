@@ -17,6 +17,8 @@
   - Navigate to the Assets > Packages > IronPython.3.4.0-alpha1 > lib > net46 folder and delete IronPython.Wpf.dll. It seems to be unnecessary and fixes the issue.
 - You also should go to Edit > Project Settings > Player > Other Settings > Configuration and change the Api Compatibility Level to .Net 4.x to be safe. Apparently there can be some issues using .Net Standard 2.0.
 # Using IronPython
+## Points of Note
+- 
 ## In a C# Script
 - Using the `IronPython.Hosting` namespace
 - Create the engine
