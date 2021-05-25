@@ -1,0 +1,17 @@
+# Installation
+[IronPython](https://ironpython.net/) is an implementation of Python based on [Python.Net](http://pythonnet.github.io/). To install it you are first going to need to install a NuGet package manager.
+## Installing NuGet Package Manager
+- [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity)
+- Download the latest release here, [Releases](https://github.com/GlitchEnzo/NuGetForUnity/releases)
+  - Get the .unitypackage
+- In Unity, go to Assets > Import Package > Custom Package
+- Navigate to the location where you downloaded NuGetForUnity and select the .unitypackage.
+- In the top menu bar in Unity you should now see a NuGet dropdown.
+## Installing IronPython
+- In Unity, navigate to NuGet > Manage NuGet Packages.
+- In the window that opens, select `Show All Versions` and `Show Prerelease`.
+- Search for ironpython in the search bar.
+- Install IronPython version 3.4.0-alpha1 (should be the first result).
+  - You can also install IronPython.StdLib if you think you will need it.
+- When everything is compiled you might see an error with IronPython.Wpf.dll.
+  - Navigate to the Assets > Packages > IronPython.3.4.0-alpha1 > lib > net46 folder and delete IronPython.Wpf.dll. It seems to be unnecessary and fixes the issue.
