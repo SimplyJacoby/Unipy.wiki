@@ -16,3 +16,12 @@
 - When everything is compiled you might see an error with IronPython.Wpf.dll.
   - Navigate to the Assets > Packages > IronPython.3.4.0-alpha1 > lib > net46 folder and delete IronPython.Wpf.dll. It seems to be unnecessary and fixes the issue.
 - You also should go to Edit > Project Settings > Player > Other Settings > Configuration and change the Api Compatibility Level to .Net 4.x to be safe. Apparently there can be some issues using .Net Standard 2.0.
+# Using IronPython
+## In a C# Script
+- Using the `IronPython.Hosting` namespace
+- Create the engine
+  - `var engine = Python.CreateEngine();`
+- Use the engine to run a Python script
+  - dynamic py = engine.ExecuteFile("path/to/file.py");
+- Use py to access variables, methods, classes, etc in the Python script using dot notation
+  - See script.py and CallingPython.cs for examples of how to do this.
