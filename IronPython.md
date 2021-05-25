@@ -1,5 +1,5 @@
 # Installation
-[IronPython](https://ironpython.net/) is an implementation of Python based on [Python.Net](http://pythonnet.github.io/). To install it you are first going to need to install a NuGet package manager.
+[IronPython](https://ironpython.net/) is an implementation of Python based on [Python.Net](http://pythonnet.github.io/). To install it you are first going to need to install a NuGet package manager into Unity.
 ## Installing NuGet Package Manager
 - [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity)
 - Download the latest release [here](https://github.com/GlitchEnzo/NuGetForUnity/releases).
