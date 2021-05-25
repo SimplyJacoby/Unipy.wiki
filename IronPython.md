@@ -18,7 +18,7 @@
 - You also should go to Edit > Project Settings > Player > Other Settings > Configuration and change the Api Compatibility Level to .Net 4.x to be safe. Apparently there can be some issues using .Net Standard 2.0.
 # Using IronPython
 ## Points of Note
-- In NuGet Package Manager, **DON'T UPDATE** System.Runtime.CompilerServices.Unsafe. Version 4.5.3 works for me, version 5.0.0 does not. I'm not sure why and I'm still looking into it.
+- In NuGet Package Manager, **DO NOT UPDATE** System.Runtime.CompilerServices.Unsafe. Version 4.5.3 works for me, version 5.0.0 does not. I'm not sure why and I'm still looking into it.
 ## In a C# Script
 - Using the `IronPython.Hosting` namespace
 - Create the engine
