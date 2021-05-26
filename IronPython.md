@@ -20,6 +20,7 @@
 - In command prompt, cd into the /IronPython.3.4.0-alpha1/net46 directory.
 - Execute `ipy -X:Frames -m ensurepip`, which makes sure you have pip installed.
 - Now you can add any library you want by executing `ipy -X:Frames -m pip install library-name`.
+- ** This seems to correctly install the libraries, however I'm still getting errors when importing libraries into Python scripts. The errors seem unrelated though, they have to do with the Microsoft.Scripting.Interpreter.
 ## In a C# Script
 - Using the `IronPython.Hosting` namespace and the `Microsoft.Scripting.Hosting` namespace
 - Create the engine
