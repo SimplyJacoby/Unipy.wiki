@@ -31,7 +31,6 @@
      `searchPaths.Add(@"C:/Location_of_Unity_project/Assets/Plugins/IronPython.3.4.0-alpha1/Lib");`<br>
      `searchPaths.Add(@"C:/Location_of_Unity_project/Assets/Plugins/IronPython.3.4.0-alpha1/Lib/site-packages");`<br>
      `engine.SetSearchPaths(searchPaths);`
-    - Obviously for production, you wouldn't use absolute paths like this.
 - Use the engine to run a Python script
   - `dynamic py = engine.ExecuteFile("C:/path/to/file.py");`
 - Use py to access variables, methods, classes, etc in the Python script using dot notation
