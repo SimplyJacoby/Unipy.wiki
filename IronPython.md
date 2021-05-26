@@ -26,9 +26,9 @@
   - `ScriptEngine engine = Python.CreateEngine();`
 - Add the location of any libraries you want to use to the engine's search paths.
   - `ICollection<string> searchPaths = engine.GetSearchPaths();
-        searchPaths.Add(@"C:/Location_of_Unity_project/Assets/Plugins/IronPython.3.4.0-alpha1/Lib");
-        searchPaths.Add(@"C:/Location_of_Unity_project/Assets/Plugins/IronPython.3.4.0-alpha1/Lib/site-packages");
-        engine.SetSearchPaths(searchPaths);`
+     searchPaths.Add(@"C:/Location_of_Unity_project/Assets/Plugins/IronPython.3.4.0-alpha1/Lib");
+     searchPaths.Add(@"C:/Location_of_Unity_project/Assets/Plugins/IronPython.3.4.0-alpha1/Lib/site-packages");
+     engine.SetSearchPaths(searchPaths);`
     - Obviously for production, you wouldn't use absolute paths like this.
 - Use the engine to run a Python script
   - `dynamic py = engine.ExecuteFile("C:/path/to/file.py");`
