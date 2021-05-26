@@ -16,6 +16,7 @@
 - You also should go to Edit > Project Settings > Player > Other Settings > Configuration and change the Api Compatibility Level to .Net 4.x to be safe. Apparently there can be some issues using .Net Standard 2.0.
 # Using IronPython
 ## Points of Note
+- Since IronPython is based on .NET and not C like CPython, you cannot use libraries which are C based. Numpy is the big one that comes to mind.
 ## Installing External Python Libraries
 - In command prompt, cd into the /IronPython.3.4.0-alpha1/net46 directory.
 - Execute `ipy -X:Frames -m ensurepip`, which makes sure you have pip installed.
