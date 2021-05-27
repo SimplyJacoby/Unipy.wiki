@@ -24,3 +24,14 @@ python.exe -m pip install module-name
 ```
 ## Final Steps
 - You should go to Edit > Project Settings > Player > Other Settings > Configuration and change the Api Compatibility Level to .Net 4.x to be safe. Apparently there can be some issues using .Net Standard 2.0.
+
+# Using Python.NET in Unity
+## Python.NET in a C# Script
+- In a C# script you will want to include in the Start() method
+```C#
+void Start()
+    {
+        Runtime.PythonDLL = Application.dataPath + "/StreamingAssets/python-3.9.5-embed-amd64/python39.dll";
+        PythonEngine.Initialize(mode: ShutdownMode.Reload);
+    }
+```
