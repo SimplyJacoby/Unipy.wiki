@@ -47,7 +47,7 @@ public void OnApplicationQuit()
 ```
 - You can see an example of how to actually use Python.NET in [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy7/Assets/Scripts/CallingPython.cs)
 - Some basic things you should know are
-  - You should wrap all of your code in
+  - You should wrap all of your code in the Py.GIL (Python Global Interpreter Lock) which is a mutex that ensures only one thread has control of the Python interpreter at a time.
 ```C#
 using (Py.GIL())
 {
