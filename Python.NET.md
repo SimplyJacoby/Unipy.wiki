@@ -22,3 +22,5 @@ python.exe get-pip.py
 ```
 python.exe -m pip install module-name
 ```
+## Final Steps
+- You should go to Edit > Project Settings > Player > Other Settings > Configuration and change the Api Compatibility Level to .Net 4.x to be safe. Apparently there can be some issues using .Net Standard 2.0.
