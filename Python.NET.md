@@ -30,27 +30,27 @@ python.exe -m pip install module-name
 - In a C# script you will want to include in the Start() method. This locates the Python.Runtime.dll
 ```C#
 void Start()
-    {
-        Runtime.PythonDLL = Application.dataPath + "/StreamingAssets/python-3.9.5-embed-amd64/python39.dll";
-        PythonEngine.Initialize(mode: ShutdownMode.Reload);
-    }
+{
+    Runtime.PythonDLL = Application.dataPath + "/StreamingAssets/python-3.9.5-embed-amd64/python39.dll";
+    PythonEngine.Initialize(mode: ShutdownMode.Reload);
+}
 ```
 - You will also want a method for shutting down Python.
 ```C#
 public void OnApplicationQuit()
+{
+    if (PythonEngine.IsInitialized)
     {
-        if (PythonEngine.IsInitialized)
-        {
-            PythonEngine.Shutdown(ShutdownMode.Reload);
-        }
+        PythonEngine.Shutdown(ShutdownMode.Reload);
     }
+}
 ```
 - You can see an example of how to actually use Python.NET in [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy7/Assets/Scripts/CallingPython.cs)
 - Some basic things you should know are
   - You should wrap all of your code in
 ```C#
 using (Py.GIL())
-        {
+{
 
-        }
+}
 ```
