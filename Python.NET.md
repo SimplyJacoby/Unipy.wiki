@@ -45,7 +45,6 @@ public void OnApplicationQuit()
     }
 }
 ```
-- You can see an example of how to actually use Python.NET in [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy7/Assets/Scripts/CallingPython.cs)
 - You should wrap all of your code in the Py.GIL (Python Global Interpreter Lock) which is a mutex that ensures only one thread has control of the Python interpreter at a time.
 ```C#
 using (Py.GIL())
@@ -53,7 +52,7 @@ using (Py.GIL())
 
 }
 ```
-- One of the first things you will want to do is import sys. This will allow you to run your scripts.
+- One of the first things you will want to do is import sys.
 ```C#
 dynamic sys = PyModule.Import("sys");
 ```
@@ -62,3 +61,4 @@ dynamic sys = PyModule.Import("sys");
 sys.path.append(@"C:/Users/Jacob Bream/Documents/Biomojo/Unipy/Unipy7/Assets/Python");
 dynamic scope = Py.Import("script");
 ```
+- With the scope variable, you can access variables, methods, classes, etc in the Python script. You will see examples of this in [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy7/Assets/Scripts/CallingPython.cs)
