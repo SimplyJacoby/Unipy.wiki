@@ -66,4 +66,4 @@ dynamic scope = Py.Import("script");
 # Limitations
 - Currently, haven't figured out a way to get it working with Hololens.
 - Have to be careful to pay attention to types, as conversions don't always work exactly how would think they would.
-- In order to send Arrays to C#, you have to use System.Arrays in Python. You could still use lists in Python, you would just have to ensure you convert it to a System.Array before C# accesses it.
+  - In order to send Arrays to C#, you have to use System.Arrays in Python. You could still use lists in Python, you would just have to ensure you convert it to a System.Array before C# accesses it.
