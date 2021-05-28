@@ -1,4 +1,4 @@
-## Installing Python for Unity
+# Installing Python for Unity
 [Python for Unity](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/index.html) is an experimental package that allows a user to run python scripts in Unity. Since it is experimental, there is an unconventional way of installing it:<br>
 ### For 2021 Unity versions
 In Window > Package Manager ><br>
@@ -10,7 +10,7 @@ In Window > Package Manager ><br>
 Enter `https://github.com/needle-mirror/com.unity.scripting.python.git`.<br>
 This method is a little less desirable because you are sourcing Python for Unity from a third party git repository. I would assume updates to this repo will not be immediate.
 
-## Getting Started
+# Getting Started
 [Python for Unity Settings Documentation](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/settings.html)<br>
 ### Points of Note
 * Version 4.0.0exp5 uses Python 3.7.9
@@ -19,7 +19,7 @@ This method is a little less desirable because you are sourcing Python for Unity
   * Use pip to install any library you need
 * Compatible with requirements.txt file to ensure everyone is using the same libraries and versions
 
-## Guide
+# Guide
 [Python for Unity Guide](https://docs.unity3d.com/Packages/com.unity.scripting.python@4.0/manual/inProcessAPI.html)<br>
 In this repository I have created a simple Unity project that can run a Python script. You can look through that to get a feel for what you can do.<br>
 - [script.py](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy/Assets/script.py)
@@ -50,3 +50,5 @@ In this repository I have created a simple Unity project that can run a Python s
 * Since Python doesn't explicitly support arrays in the same way as C# (Python has Lists), using arrays from C# isn't as straightforward as other variable types. Luckily, Python seems to be okay with indexing C# arrays, so you can access individual values. This means that we can iterate through a C# array to create a new identical Python List. The only issue is that there is no easy way to get the length of the C# array in Python, so what I did was create a global int variable in C# to store the length of the array, which I can then access in Python.
   * Setting values in a C# from Python is easy since we can index the array.
   * Adding values to a List in Python is easy, but eventually the List must be made back in to an array when it is sent to C#. After some testing, I think it would be way easier to send the Python List back to a C# ArrayList since an ArrayList is dynamically sizeable. Then you would just convert the ArrayList to an array within C#.
+# Limitations
+- Will only work in UnityEditor. Will not work in full builds.
