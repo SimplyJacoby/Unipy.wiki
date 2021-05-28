@@ -61,7 +61,7 @@ dynamic sys = PyModule.Import("sys");
 sys.path.append(@"C:/Users/Jacob Bream/Documents/Biomojo/Unipy/Unipy7/Assets/Python");
 dynamic scope = Py.Import("script");
 ```
-- With the scope variable, you can access variables, methods, classes, etc in the Python script. You will see examples of this in [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy7/Assets/Scripts/CallingPython.cs)
+- With the scope variable, you can access variables, methods, classes, etc in the Python script. You will see examples of this in [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy7/Assets/Scripts/CallingPython.cs) and the related [script.py](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy7/Assets/Python/script.py)
 
 # Limitations
 - Currently, haven't figured out a way to get it working with Hololens.
