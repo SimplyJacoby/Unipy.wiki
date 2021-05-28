@@ -37,3 +37,5 @@
   - See [script.py](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy5/Assets/Python/script.py) and [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy5/Assets/Scripts/CallingPython.cs) for examples of how to do this.
 - If you simply want to run the script and don't care about accessing any data, you can skip assigning the variable
   - `engine.ExecuteFile("path/to/file.py");`
+# Limitations
+- External Python libraries don't work well.
