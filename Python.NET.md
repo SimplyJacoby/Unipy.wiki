@@ -62,3 +62,7 @@ sys.path.append(@"C:/Users/Jacob Bream/Documents/Biomojo/Unipy/Unipy7/Assets/Pyt
 dynamic scope = Py.Import("script");
 ```
 - With the scope variable, you can access variables, methods, classes, etc in the Python script. You will see examples of this in [CallingPython.cs](https://github.com/SimplyJacoby/Unipy/blob/main/Unipy7/Assets/Scripts/CallingPython.cs)
+
+# Limitations
+- Currently, haven't figured out a way to get it working with Hololens.
+- When shut down, pythonnet will not fully wipe memory and references. [Related Issue](https://github.com/pythonnet/pythonnet/issues/743)
