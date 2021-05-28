@@ -67,4 +67,5 @@ dynamic scope = Py.Import("script");
 - Currently, haven't figured out a way to get it working with Hololens.
 - (MIGHT BE FIXED) When shut down, pythonnet will not fully wipe memory and references. [Related Issue](https://github.com/pythonnet/pythonnet/issues/743)
 - A new issue related to having possibly fixed the previous issue, is that on a second run of a script, Unity will crash.
-  - This seems to happen with numpy and scipy (which uses numpy), but not with sympy.
+  - Seems to be related to using external libraries
+    - This seems to happen with numpy and scipy (which uses numpy), but not with sympy.
