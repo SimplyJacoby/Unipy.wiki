@@ -27,7 +27,7 @@ python.exe -m pip install module-name
 
 # Using Python.NET in Unity
 ## Python.NET in a C# Script
-- In a C# script you will want to include this in the Start() method. This locates the Python.Runtime.dll. You will probably want to use the Soft shutdown mode, as it prevents crashes when using certain Python libraries. https://github.com/pythonnet/pythonnet/issues/701
+- In a C# script you will want to include this in the Start() method. This locates the Python.Runtime.dll. You will probably want to use the Soft shutdown mode, as it prevents crashes when using certain Python libraries. https://github.com/pythonnet/pythonnet/pull/958
 ```C#
 void Start()
 {
